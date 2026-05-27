@@ -1,4 +1,4 @@
-let produtos []
+let produtos = [];
 let soma = 0;
 let preco
 
@@ -25,7 +25,7 @@ for (let i = 0; i < 5; i++) {
         }
         
     }
-
+soma = soma + preco
     produtos[i] = {
         nomeProduto: nome,
         precoProduto: preco,
