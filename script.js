@@ -40,7 +40,6 @@ let precoMenor = produto[0].preco;
 for (let i = 0; i < produtos.length; i++) {
     mensagem += "Produto: " + produtos [i].nomeProduto + "\n";
     mensagem += "Preço: R$ " + produtos [i].precoProduto + "\n\n";
-    mensagem += "Preço: R$ " + produtos [i].somaProduto + "\n\n";
     mensagem += "-------------------\n\n";
 
     if(produtos[i].preco > precoMaior){
